@@ -1,24 +1,17 @@
-# Якушанов Денис
+Якушанов Денис
 
-Стажёр Application Security • Москва<br>
-Студент РТУ МИРЭА, направление «Фундаментальная информатика и ИТ»
+AppSec-инженер • 1 год коммерческого опыта • Москва
+Студент 3-го курса РТУ МИРЭА — «Фундаментальная информатика и ИТ» (профиль: ИИ и машинное обучение)
+Занимаюсь безопасностью веб- и мобильных приложений в рамках SSDLC: провожу ручной аудит и ревью кода, валидирую находки сканеров, собираю цепочку доказательств (PoC), проверяю достижимость уязвимости, оцениваю impact и помогаю разработчикам устранять первопричину.
 
-Занимаюсь безопасностью веб- и мобильных приложений: анализирую код и
-конфигурацию, собираю цепочку доказательств, проверяю достижимость уязвимости,
-оцениваю impact и предлагаю исправление первопричины.
+Навыки
 
-## Навыки
-
-**AppSec:** secure code review, vulnerability triage, SAST/DAST, threat modeling,
-dependency analysis, OWASP Top 10 и CWE Top 25<br>
-**Web:** анализ authentication, authorization, input/output boundaries,
-server-side requests, парсеров, загрузки файлов и browser security controls<br>
-**Mobile:** OWASP MASVS/MSTG; проверка хранения данных, сетевого взаимодействия,
-аутентификации, WebView и платформенных настроек<br>
-**SSDLC:** понимаю роль security requirements, SAST, DAST, dependency scanning и
-security gates в SDLC; знаком с моделями зрелости OWASP SAMM и BSIMM<br>
-**Инструменты:** Burp Suite, OWASP ZAP, Semgrep, Nmap, Nuclei, Docker, Kali Linux<br>
-**Языки:** Python, JavaScript, SQL, Bash
+AppSec: secure code review, vulnerability triage (отсев false positive), SAST/DAST/SCA, threat modeling, OWASP Top 10 и CWE Top 25
+Web: аудит authentication, authorization (IDOR), input/output boundaries, SSRF, SQLi, XSS, CSRF, XXE, SSTI, Path Traversal, CORS, парсеров и загрузки файлов
+Mobile: OWASP MASVS/MSTG; проверка хранения данных, сетевого взаимодействия, аутентификации, WebView и платформенных настроек
+SSDLC & DevSecOps: security gates в CI/CD (GitHub Actions), сканирование образов и зависимостей (Trivy), контроль утечек секретов (Gitleaks), харденинг Dockerfile (Hadolint), OWASP SAMM / BSIMM
+Инструменты: Burp Suite, OWASP ZAP, Semgrep, Trivy, Gitleaks, Hadolint, Nmap, Nuclei, Docker, Kali Linux
+Языки: Python, JavaScript, SQL, Bash
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
