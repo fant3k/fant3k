@@ -1,49 +1,46 @@
-Якушанов Денис
+# Денис Якушанов
 
-AppSec-инженер • 1 год коммерческого опыта • Москва
-Студент 3-го курса РТУ МИРЭА — «Фундаментальная информатика и ИТ» (профиль: ИИ и машинное обучение)
-Занимаюсь безопасностью веб- и мобильных приложений в рамках SSDLC: провожу ручной аудит и ревью кода, валидирую находки сканеров, собираю цепочку доказательств (PoC), проверяю достижимость уязвимости, оцениваю impact и помогаю разработчикам устранять первопричину.
+**Инженер по безопасности приложений (AppSec) · Москва**
 
-Навыки
+Год работал в Bixis. Проверял веб-приложения и API перед релизами, проводил ревью кода и разбирал результаты SAST, DAST и SCA. Вместе с разработчиками проверял исправления.
 
-AppSec: secure code review, vulnerability triage (отсев false positive), SAST/DAST/SCA, threat modeling, OWASP Top 10 и CWE Top 25
-Web: аудит authentication, authorization (IDOR), input/output boundaries, SSRF, SQLi, XSS, CSRF, XXE, SSTI, Path Traversal, CORS, парсеров и загрузки файлов
-Mobile: OWASP MASVS/MSTG; проверка хранения данных, сетевого взаимодействия, аутентификации, WebView и платформенных настроек
-SSDLC & DevSecOps: security gates в CI/CD (GitHub Actions), сканирование образов и зависимостей (Trivy), контроль утечек секретов (Gitleaks), харденинг Dockerfile (Hadolint), OWASP SAMM / BSIMM
-Инструменты: Burp Suite, OWASP ZAP, Semgrep, Trivy, Gitleaks, Hadolint, Nmap, Nuclei, Docker, Kali Linux
-Языки: Python, JavaScript, SQL, Bash
+Ищу работу или стажировку в Application Security. Особенно интересны ревью кода и автоматизация проверок в CI/CD.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Semgrep](https://img.shields.io/badge/Semgrep-1B2D55?style=for-the-badge&logo=semgrep&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Nuclei](https://img.shields.io/badge/Nuclei-00ADD8?style=for-the-badge&logo=nuclei&logoColor=white)
+[Telegram](https://t.me/lapsusS1) · [LinkedIn](https://www.linkedin.com/in/denisyakushanov/) · [Демо LabSite](https://project-lab-site.vercel.app/)
 
-## Проекты
+## Избранные проекты
 
-- **[LabSite](https://github.com/fant3k/labsite-showcase)** — AppSec-тренажёр с 100+ практическими заданиями и интерактивными испытаниями: code review, evidence-based triage, Hardening, Interview и CVE Lab ([открыть сайт](https://project-lab-site.vercel.app/))
-- **[AppSec-Recon-Framework](https://github.com/fant3k/AppSec-Recon-Framework)** — инструмент разведки веб-сервисов: TCP-скан, проверка CORS, security headers и открытых файлов, smart fuzzing, отчёты JSON/Markdown
-- **[Vulnerable Notes Lab](https://github.com/fant3k/vulnerable-notes-lab)** — локальное намеренно уязвимое приложение на Python Standard Library: 8 изолированных сценариев, 16 автоматических проверок и writeup-ы RU/EN
-- **[SSH Log Analyzer](https://github.com/fant3k/ssh-log-analyzer)** — CLI-анализатор OpenSSH-логов: brute force, password spraying, распределённые атаки и успешный вход после серии ошибок; отчёты console/JSON/CSV
-- **[Docker Security Lab](https://github.com/fant3k/docker-security-lab)** — выполненное практическое задание по SSH-харденингу и pentest веб-приложения в Docker
+### [LabSite](https://github.com/fant3k/labsite-showcase) · тренажёр для ревью кода
 
-## CTF и практика
+Подготовил 147 заданий на русском и английском языках. Участник отмечает проблемные строки и объясняет решение. Сервер проверяет ответ, а тест в GitHub Actions следит, чтобы эталоны не попали в клиентскую сборку.
 
-- 🥇 1-е место — CodeGuard CTF (ноябрь 2025)
-- Топ 5% — WatCTF F25, ник ShowOff (сентябрь 2025)
-- Полуфинал — True Tech Champ, алгоритмический трек (МТС)
-- 100+ лабораторий PortSwigger Web Security Academy
-- Google Cybersecurity Professional Certificate — пройден
+В открытом репозитории есть [проверка структуры каталога](https://github.com/fant3k/labsite-showcase/blob/main/src/catalog-contract.js), [учебный пример](https://github.com/fant3k/labsite-showcase/blob/main/examples/catalog.json) и [тесты](https://github.com/fant3k/labsite-showcase/blob/main/test/catalog.test.js). Для запуска достаточно Node.js.
 
-## Сейчас
+### Repo Health · 4-е место в треке Yandex Cloud на ЛЦТ 2026
 
-- развиваю LabSite и расширяю практику по vulnerability triage;
-- изучаю интеграцию AppSec-проверок в SSDLC;
-- ищу стажировку в Application Security.
+Был капитаном команды и спроектировал сервис оценки каталога SourceCraft, в котором около 26 тыс. репозиториев. Запретил сканеру читать по символическим ссылкам файлы за пределами рабочей копии. Написал регрессионный тест для README, исходного кода и файла зависимостей.
 
----
+### [TabShift](https://github.com/fant3k/tabshift) · оценка моделей на данных EMBER2024
 
-[Telegram](https://t.me/lapsusS1) · [LinkedIn](https://linkedin.com/in/denis-yakushanov-3307423b9)
+Сравнил пять моделей на данных за 52 недели. У LightGBM при фиксированном пороге число ложных тревог на 10 000 безопасных файлов Win64 выросло со 181 до 331. Это средние за первые и последние восемь недель. За тот же период ROC AUC изменился с 0,9985 до 0,9958.
+
+[Отчёт](https://github.com/fant3k/tabshift/blob/main/REPORT.md) · [Проверка расчётов на Python](https://github.com/fant3k/tabshift/blob/main/analysis/review.py) · [Проверка на разных временных интервалах](https://github.com/fant3k/tabshift/blob/main/ERROR_ANALYSIS.md)
+
+## Ещё два примера кода
+
+- [SSH Log Analyzer](https://github.com/fant3k/ssh-log-analyzer) — утилита для анализа журналов OpenSSH. В репозитории есть синтетический журнал, четыре правила и экспорт отчётов в JSON и CSV.
+- [Vulnerable Notes Lab](https://github.com/fant3k/vulnerable-notes-lab) — учебное приложение на Python и SQLite. Восемь сценариев с разборами на двух языках. Отдельные тесты на уровне БД проверяют, что заметку получает только владелец.
+
+## Образование и практика
+
+Учусь в РТУ МИРЭА по направлению «Фундаментальная информатика и информационные технологии». Профиль — искусственный интеллект и машинное обучение. Ожидаемый выпуск в 2028 году.
+
+- 1-е место на CodeGuard CTF, участие в WatCTF F25, полуфинал алгоритмического трека True Tech Champ.
+- Более 130 решённых заданий PortSwigger Web Security Academy.
+- Google Cybersecurity Professional Certificate.
+
+**Инструменты** · Burp Suite, OWASP ZAP, Semgrep, Trivy, Gitleaks, Docker, GitHub Actions.
+
+**Разработка** · Python, JavaScript, SQL, Bash.
+
+**Языки** · Русский — родной, английский C1, испанский B1.
